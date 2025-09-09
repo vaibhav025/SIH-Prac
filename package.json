@@ -1,0 +1,29 @@
+{
+  "name": "disaster-prep-edu-system",
+  "version": "1.0.0",
+  "description": "Disaster Preparedness and Response Education System for Schools and Colleges",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "install-deps": "npm install"
+  },
+  "keywords": [
+    "disaster",
+    "education",
+    "preparedness",
+    "schools",
+    "safety"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.6",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
